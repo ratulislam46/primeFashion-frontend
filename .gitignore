@@ -42,8 +42,6 @@ config.bat
 # Environment variables & secrets (added by GitHub Guardian)
 
 # IDE & Security (Auto-Protected by Automatic Malware Remover)
-.env
-.env.local
-.env.production
-.env.development
 .env.*.local
+
+# Environment variables & secrets (added by GitHub Guardian)
